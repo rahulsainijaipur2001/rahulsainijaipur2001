@@ -2,7 +2,7 @@
 
 # Rahul Saini 👋
 
-### Aspiring Data Analyst | BCA Graduate · NIMS University, Jaipur
+### Data Analyst |
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Building+my+Data+Analytics+journey;Turning+data+into+meaningful+insights" alt="Typing SVG" />
 
